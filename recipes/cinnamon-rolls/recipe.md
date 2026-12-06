@@ -4,10 +4,11 @@ category: Enriched bread
 tags: [cinnamon, rolls, yeast, breakfast, glaze]
 status: draft
 created: 2026-12-06
+image: images/2026-12-06-cinnamon-roll-filling-2025-12-29-txc4.jpg
 yield: 12–15 rolls
-oven: 350°F
 time:
   bake: 25–30 min
+oven: 350°F
 equipment:
   - 13" × 9" baking dish
   - Rolling pin
@@ -15,25 +16,24 @@ equipment:
   - Small bowl (for the yeast)
   - Pastry brush (optional)
   - Knife
-# Weights are converted from cups with references/conversions.yml, so they're estimates.
-# Flour is the top of the 3½–4 cup range (480 g = 100%).
+# grams are the source of truth; pct is baker's % of the flour (480 g = 100%).
 ingredients:
   - group: Dough
     items:
       - { name: Yeast, amount: 1/4 oz packet, grams: 7, pct: 1.5, estimated: true }
       - { name: Warm water, amount: 1/2 cup, grams: 113, pct: 23.5, estimated: true }
       - { name: Scalded milk, amount: 1/2 cup, grams: 113, pct: 23.5, water: 87, estimated: true }
-      - { name: Sugar, amount: 1/4 cup, grams: 50, pct: 10.4, estimated: true, note: "1 tbsp goes into the yeast" }
+      - { name: Sugar, amount: 1/4 cup, grams: 50, pct: 10.4, estimated: true, note: 1 tbsp goes into the yeast }
       - { name: Sea salt, amount: 1 tsp, grams: 6, pct: 1.3, estimated: true }
       - { name: Flour, amount: 3 1/2–4 cups, grams: 480, pct: 100, flour: true, estimated: true, note: King Arthur all-purpose and bread flour mixed }
       - { name: Egg, amount: "1", grams: 50, pct: 10.4, water: 75, estimated: true }
   - group: Filling
     items:
-      - { name: Unsalted butter, amount: 1/2 cup, grams: 113, pct: 23.5, water: 16, estimated: true, note: melted, brushed over the dough }
-      - { name: Brown sugar, amount: 1/4 cup, grams: 53, pct: 11.1, estimated: true }
+      - { name: Unsalted butter, amount: 1/2 cup, grams: 113, pct: 23.5, water: 16, estimated: true, note: melted }
+      - { name: Brown sugar, amount: 1/4 cup, grams: 53, pct: 11, estimated: true }
       - { name: Sugar, amount: 1/2 cup, grams: 99, pct: 20.6, estimated: true }
       - { name: Cinnamon, amount: 2 tbsp }
-      - { name: Raisins, nuts, apple or other add-ins, note: optional }
+      - { name: Raisins, note: optional }
   - group: Vanilla glaze
     items:
       - { name: Unsalted butter, amount: 4 tbsp, grams: 57, pct: 11.9, water: 16, estimated: true }
