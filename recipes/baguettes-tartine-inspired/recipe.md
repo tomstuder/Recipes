@@ -4,12 +4,13 @@ category: Bread
 tags: [baguette, sourdough, poolish, tartine, baking-stone]
 status: draft
 created: 2026-12-06
-oven: 500°F, then 475°F
+image: images/2026-12-06-2026-11-23-baguettes-board-2025-11-22-idor-pid3.jpg
 time:
   autolyse: 25–40 min
   bulk: 2 hours of turns, then 1–2 hours
   final rest: 2½–3 hours
   bake: 25–30 min
+oven: 500°F, then 475°F
 equipment:
   - Bench knife
   - Kitchen towels (couche), floured with rice flour
@@ -17,8 +18,7 @@ equipment:
   - Pizza peel
   - Rimmed baking sheet with water-soaked towels
   - Lame or razor
-# grams are the source of truth; pct is baker's % of the flour in the final dough
-# (650 g + 350 g = 1000 g = 100%). The leaven and poolish carry their own flour and water.
+# grams are the source of truth; pct is baker's % of the flour (1000 g = 100%).
 ingredients:
   - group: Final dough
     items:
@@ -32,14 +32,14 @@ ingredients:
     note: Makes more than the 400 g the dough uses.
     items:
       - { name: Mature starter, amount: 1 tbsp }
-      - { name: All-purpose flour, grams: 220 }
-      - { name: Water, grams: 220, note: 80°F }
+      - { name: All-purpose flour, grams: 220, pct: 22 }
+      - { name: Water, grams: 220, pct: 22, note: 80°F }
   - group: Poolish
     note: Makes slightly more than the 400 g the dough uses.
     items:
-      - { name: All-purpose flour, grams: 200 }
-      - { name: Water, grams: 200, note: 75°F }
-      - { name: Active dry yeast, grams: 3 }
+      - { name: All-purpose flour, grams: 200, pct: 20 }
+      - { name: Water, grams: 200, pct: 20, note: 75°F }
+      - { name: Active dry yeast, grams: 3, pct: 0.3 }
 ---
 
 # Baguettes - Tartine Inspired
