@@ -29,10 +29,9 @@ ingredients:
       - { name: Egg, amount: "1", grams: 50, pct: 10.4, water: 75, estimated: true }
   - group: Filling
     items:
-      - { name: Unsalted butter, amount: 1/2 cup, grams: 113, pct: 23.5, water: 16, estimated: true, note: melted }
-      - { name: Brown sugar, amount: 1/4 cup, grams: 53, pct: 11, estimated: true }
-      - { name: Sugar, amount: 1/2 cup, grams: 99, pct: 20.6, estimated: true }
-      - { name: Cinnamon, amount: 2 tbsp }
+      - { name: Unsalted butter, amount: 1/2 cup, grams: 113, pct: 23.5, water: 16, estimated: true, note: softened at room temperature (not melted) }
+      - { name: Brown sugar, amount: 2/3–1 cup packed, grams: 142, pct: 29.6, estimated: true, note: grams are for 2/3 cup }
+      - { name: Cinnamon, amount: 1 1/2–2 1/2 tbsp }
       - { name: Raisins, note: optional }
   - group: Vanilla glaze
     items:
@@ -54,7 +53,8 @@ ingredients:
 5. While you wait, mix the filling and the glaze (butter, powdered sugar and vanilla, thinned with
    hot water).
 6. On a lightly floured surface, roll the dough out flat, about 15" wide (square).
-7. Melt the butter and brush or drizzle it over the dough. Add the dry filling mix on top.
+7. Spread the filling over the dough, either as a paste or by spreading the softened butter first
+   and pressing the brown sugar and cinnamon on top. See Cinnamon roll filling below.
 8. Roll the dough up tightly from the edge closest to you.
 9. Cut into 12–15 slices, about two finger widths apart.
 10. Place the slices in the buttered baking dish. Let rise 1–2 hours, until doubled. Setting the
@@ -62,6 +62,40 @@ ingredients:
 11. Preheat the oven to 350°F while the rolls rise. Bake 25–30 minutes until golden brown.
 12. Cool 5–10 minutes, then add the glaze. Sometimes I leave it off and let each person frost
     their own.
+
+## Cinnamon roll filling
+
+Cinnamon roll filling is a simple mix of softened butter, packed brown sugar and ground cinnamon,
+spread onto rolled-out dough before rolling and slicing.
+
+### Basic ratio & ingredients
+
+- **Butter:** 1/2 cup (113 g), room temperature and softened—not melted or hot, so it doesn't
+  separate and oil out.
+- **Brown sugar:** 2/3 to 1 cup packed (light or dark brown sugar gives a deeper caramel flavor
+  than granulated sugar).
+- **Cinnamon:** 1 1/2 to 2 1/2 tablespoons ground cinnamon (Saigon or Vietnamese cinnamon brings
+  bold spice).
+- **Optional binder or extras:** A pinch of salt, 1–2 teaspoons of cornstarch, flour or potato
+  starch to thicken and prevent leaking, or add-ins like chopped pecans, walnuts, raisins,
+  cardamom or orange zest.
+
+### Two ways to apply it
+
+- **Paste method:** Stir the softened butter, brown sugar and cinnamon into a thick, spreadable
+  paste, then spread evenly across the dough. This keeps swirls neat and reduces oozing during
+  baking.
+- **Layered/dry-rub method:** Spread softened butter over the dough first, then sprinkle the mixed
+  brown sugar and cinnamon on top and press it gently into the butter before rolling.
+
+### Tips for gooey rolls
+
+- **Pour warm heavy cream before baking:** Pouring roughly 1/4 to 1/2 cup of warm heavy cream over
+  shaped rolls right before they go in the oven creates a soft, gooey, caramel-like base.
+- **Watch the butter temperature:** Over-warm or melted butter can slide out when you roll the
+  dough. If your paste gets too loose, chill it briefly before spreading.
+- **Use a paste for clean spirals:** Matching the right butter consistency and sugar mix helps
+  lock in moisture without turning the inside dry.
 
 ## Baker's percentages
 
