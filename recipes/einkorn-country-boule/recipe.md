@@ -4,10 +4,17 @@ category: Bread
 tags: [sourdough, einkorn, high-hydration, boule, wheat-stalk-score]
 status: draft
 created: 2026-12-29
+oven: 500°F, then 475°F
+time:
+  autolyse: about 3 hours
+  bulk: about 5 hours
+  cold proof: 12–13 hours
+  bake: 30 min
 image: images/2026-12-29-boule-wheat-stalk.jpg
 yield: 1 boule (~614 g dough)
 equipment:
   - Round banneton
+  - Dutch oven
   - Lame or razor
 # grams are the source of truth; pct is baker's % of the flour (305 g = 100%).
 # The starter's flour is not in the base, which is how the app counts it.
@@ -17,7 +24,7 @@ ingredients:
       - { name: Bread flour, grams: 250, pct: 82, flour: true }
       - { name: Einkorn flour, grams: 55, pct: 18, flour: true }
       - { name: Water, grams: 250, pct: 82, water: 100 }
-      - { name: Sourdough starter, grams: 51, pct: 16.7, hydration: 100, note: "bread flour starter; 100% hydration assumed" }
+      - { name: Sourdough starter, grams: 51, pct: 16.7, hydration: 75, note: "bread flour starter, about 75% hydration" }
       - { name: Salt, grams: 8, pct: 2.6 }
 ---
 
@@ -30,13 +37,25 @@ scored with a wheat stalk. Baked December 29, 2026, side by side with the
 
 | | |
 |---|---|
-| Overall hydration | 83.4% (including the starter, if it's at 100% hydration) |
-| Prefermented flour | 7.7% |
+| Overall hydration | 81.4% (including the starter at 75% hydration) |
+| Prefermented flour | 8.7% |
 | Total dough | 614 g |
 
 ## Method
 
-_Not written yet._
+1. **Refresh the starter** the night before, then again about 3 hours before it goes into the dough. My starter
+   is about 75% hydration.
+2. **Long autolyse.** While the starter rises for those 3 hours, mix the flours and water and let
+   them rest.
+3. **Add the starter and salt** and mix them in.
+4. **Stretch and fold.** Do 5 sets of stretch and folds in the bowl.
+5. **Laminate** the dough.
+6. **Bulk ferment** about 5 hours at 71–73°F (22–23°C). My dough started at 78°F (26°C) and
+   settled close to 71°F (22°C).
+7. **Shape** a boule and set it in the round banneton.
+8. **Cold proof** in the fridge overnight, 12–13 hours.
+9. **Bake** in a Dutch oven at 500°F (260°C). Score, bake covered for 15 minutes, then
+   uncover, drop to 475°F (246°C) and bake 15 minutes more.
 
 ## Notes
 
